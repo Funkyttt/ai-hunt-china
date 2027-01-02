@@ -1,6 +1,6 @@
 {
   "status": "failed",
-  "updated_at": "2027-01-01T15:51:30+08:00",
+  "updated_at": "2027-01-02T15:28:45+08:00",
   "message": "RuntimeError: DeepSeek 调用失败：401 Client Error: Unauthorized for url: https://api.deepseek.com/chat/completions",
   "product_count": 0,
   "model": "deepseek-v4-flash"
